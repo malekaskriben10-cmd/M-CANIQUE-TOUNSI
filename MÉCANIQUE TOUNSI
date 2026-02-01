@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MÉCANIQUE TOUNSI | Atelier Moto</title>
+    <style>
+        :root {
+            --accent: #E30613; /* Tunisian Red */
+            --dark: #121212;
+            --gray: #2c2c2c;
+            --text: #f0f0f0;
+        }
+
+        body { font-family: 'Oswald', sans-serif; margin: 0; background: var(--dark); color: var(--text); }
+        
+        /* Navigation */
+        nav { background: rgba(0,0,0,0.9); padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--accent); position: sticky; top: 0; z-index: 100; }
+        .logo { font-size: 1.8rem; font-weight: 800; letter-spacing: 2px; color: #fff; }
+        .logo span { color: var(--accent); }
+        nav a { color: #fff; text-decoration: none; margin-left: 25px; text-transform: uppercase; font-size: 0.9rem; transition: 0.3s; }
+        nav a:hover { color: var(--accent); }
+
+        /* Hero Section */
+        .hero { 
+            height: 80vh; 
+            background: linear-gradient(to right, rgba(0,0,0,0.8), transparent), url('https://images.unsplash.com/photo-1485965120184-e220f721d03e?q=80&w=2070');
+            background-size: cover; background-position: center;
+            display: flex; flex-direction: column; justify-content: center; padding: 0 10%;
+        }
+        .hero h1 { font-size: 4rem; line-height: 1; margin: 0; text-transform: uppercase; }
+        .hero p { font-size: 1.2rem; color: #bbb; max-width: 500px; margin: 20px 0; }
+
+        /* Service Form */
+        .booking-container { padding: 60px 10%; background: var(--gray); }
+        .booking-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+        form { background: #1a1a1a; padding: 30px; border-radius: 8px; border-left: 5px solid var(--accent); }
+        input, select, textarea { width: 100%; padding: 12px; margin: 10px 0; background: #333; border: 1px solid #444; color: white; border-radius: 4px; }
+        .btn { background: var(--accent); color: white; padding: 15px 40px; border: none; cursor: pointer; font-weight: bold; text-transform: uppercase; transition: 0.3s; width: 100%; }
+        .btn:hover { background: #b3050f; transform: scale(1.02); }
+
+        .footer { text-align: center; padding: 40px; border-top: 1px solid #333; font-size: 0.8rem; color: #666; }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav>
+    <div class="logo">MÉCANIQUE <span>TOUNSI</span></div>
+    <div>
+        <a href="#about">L'Atelier</a>
+        <a href="#services">Services</a>
+        <a href="#rdv">Prendre RDV</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>L'EXPERT DU <br>MOTORISÉ.</h1>
+    <p>Entretien, réparation et customisation à Tunis. Confiez votre machine aux mains de passionnés.</p>
+    <div style="width: 250px;"><a href="#rdv" class="btn" style="text-align:center; display:block; text-decoration:none;">RÉSERVER UN SERVICE</a></div>
+</section>
+
+<section class="booking-container" id="rdv">
+    <div class="booking-grid">
+        <div>
+            <h2>PRENDRE RENDEZ-VOUS</h2>
+            <p>Besoin d'un diagnostic ou d'une vidange ? Remplissez le formulaire et notre équipe vous contactera dans les 24h.</p>
+            <p>📍 Zone Industrielle, Tunis<br>📞 +216 71 000 000</p>
+        </div>
+        <form>
+            <input type="text" placeholder="Votre Nom complet" required>
+            <input type="text" placeholder="Modèle de Moto (ex: Yamaha TMAX, Honda CB)" required>
+            <select>
+                <option value="">Type de Service</option>
+                <option value="vidange">Vidange & Révision</option>
+                <option value="moteur">Réparation Moteur</option>
+                <option value="pneus">Changement Pneus</option>
+                <option value="custom">Projet Custom</option>
+            </select>
+            <textarea placeholder="Décrivez le problème..."></textarea>
+            <button type="submit" class="btn">ENVOYER LA DEMANDE</button>
+        </form>
+    </div>
+</section>
+
+<div class="footer">
+    &copy; 2026 MÉCANIQUE TOUNSI. Ride Safe.
+</div>
+
+</body>
+</html>
